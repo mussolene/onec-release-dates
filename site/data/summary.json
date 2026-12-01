@@ -46,9 +46,9 @@
       "config_name": "1C:ERP WE (English code) (2.6)",
       "source_config_id": "ERPWEENG",
       "version_branch": "2.6",
-      "version": "2.6.2.76",
-      "date": "2026-11-16",
-      "date_ru": "16.11.2026",
+      "version": "2.6.3.39",
+      "date": "2026-11-30",
+      "date_ru": "30.11.2026",
       "source": "its.1c.ru news",
       "month": "202611",
       "source_kind": "its"
@@ -58,19 +58,19 @@
       "config_name": "1C:ERP WE (English code) (2.6)",
       "source_config_id": "ERPWEENG",
       "version_branch": "2.6",
-      "version": "2.6.2.76",
-      "date": "2026-11-16",
-      "date_ru": "16.11.2026",
+      "version": "2.6.3.39",
+      "date": "2026-11-30",
+      "date_ru": "30.11.2026",
       "source": "its.1c.ru news",
       "month": "202611",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-16",
-      "count": 7
+      "cutoff": "2025-11-30",
+      "count": 8
     },
-    "release_count": 7,
+    "release_count": 8,
     "sources": [
       "its.1c.ru news"
     ]
@@ -122,9 +122,9 @@
       "config_name": "1C:ERP WE (с русским кодом) (2.6)",
       "source_config_id": "ERPWERU",
       "version_branch": "2.6",
-      "version": "2.6.2.76",
-      "date": "2026-11-16",
-      "date_ru": "16.11.2026",
+      "version": "2.6.3.39",
+      "date": "2026-11-30",
+      "date_ru": "30.11.2026",
       "source": "its.1c.ru news",
       "month": "202611",
       "source_kind": "its"
@@ -134,19 +134,19 @@
       "config_name": "1C:ERP WE (с русским кодом) (2.6)",
       "source_config_id": "ERPWERU",
       "version_branch": "2.6",
-      "version": "2.6.2.76",
-      "date": "2026-11-16",
-      "date_ru": "16.11.2026",
+      "version": "2.6.3.39",
+      "date": "2026-11-30",
+      "date_ru": "30.11.2026",
       "source": "its.1c.ru news",
       "month": "202611",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-16",
-      "count": 7
+      "cutoff": "2025-11-30",
+      "count": 8
     },
-    "release_count": 7,
+    "release_count": 8,
     "sources": [
       "its.1c.ru news"
     ]

@@ -1,10 +1,10 @@
 # 1C release dates
 
-Generated: 2026-11-30T09:13:25
+Generated: 2026-12-01T16:48:38
 
 Configurations: 148
 
-Releases: 13052
+Releases: 13054
 
 
 ## Configuration Summary
@@ -12,9 +12,9 @@ Releases: 13052
 | configuration | id | current_release | year_ago_release | release_count | sources |
 | --- | --- | --- | --- | --- | --- |
 | 1C:ERP WE (English code) (2.5) | ERPWEENG_2_5 | 2.5.27.113 / 19.11.2026 | 2.5.25.61 / 14.11.2025 | 162 | its.1c.ru news |
-| 1C:ERP WE (English code) (2.6) | ERPWEENG_2_6 | 2.6.2.76 / 16.11.2026 | 2.6.2.76 / 16.11.2026 | 7 | its.1c.ru news |
+| 1C:ERP WE (English code) (2.6) | ERPWEENG_2_6 | 2.6.3.39 / 30.11.2026 | 2.6.3.39 / 30.11.2026 | 8 | its.1c.ru news |
 | 1C:ERP WE (с русским кодом) (2.5) | ERPWERU_2_5 | 2.5.27.113 / 19.11.2026 | 2.5.25.61 / 14.11.2025 | 165 | its.1c.ru news |
-| 1C:ERP WE (с русским кодом) (2.6) | ERPWERU_2_6 | 2.6.2.76 / 16.11.2026 | 2.6.2.76 / 16.11.2026 | 7 | its.1c.ru news |
+| 1C:ERP WE (с русским кодом) (2.6) | ERPWERU_2_6 | 2.6.3.39 / 30.11.2026 | 2.6.3.39 / 30.11.2026 | 8 | its.1c.ru news |
 | 1С:ERP.Управление холдингом (3.1) | ERP_UH31_3_1 | 3.1.13.25 / 13.05.2025 | 3.1.13.25 / 13.05.2025 | 53 | its.1c.ru news |
 | 1С:ERP.Управление холдингом (3.2) | ERP_UH32_3_2 | 3.2.12.13 / 05.11.2026 | 3.2.10.2 / 14.10.2025 | 54 | its.1c.ru news |
 | 1С:Библиотека подключаемого оборудования (3.1) | CEL30_3_1 | 3.1.10.46 / 24.11.2023 | 3.1.10.46 / 24.11.2023 | 2 | its.1c.ru news |

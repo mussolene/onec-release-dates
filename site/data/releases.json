@@ -33112,6 +33112,18 @@
     "config_name": "Бухгалтерия государственного учреждения КОРП (2.0)",
     "source_config_id": "StateAccountingCorp",
     "version_branch": "2.0",
+    "version": "2.0.112.42",
+    "date": "2026-12-01",
+    "date_ru": "01.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "StateAccountingCorp_2_0",
+    "config_name": "Бухгалтерия государственного учреждения КОРП (2.0)",
+    "source_config_id": "StateAccountingCorp",
+    "version_branch": "2.0",
     "version": "2.0.111.70",
     "date": "2026-10-30",
     "date_ru": "30.10.2026",
@@ -36501,6 +36513,18 @@
     "date_ru": "14.08.2015",
     "source": "its.1c.ru news",
     "month": "201508",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "StateAccountingBase20_2_0",
+    "config_name": "Бухгалтерия государственного учреждения базовая (2.0)",
+    "source_config_id": "StateAccountingBase20",
+    "version_branch": "2.0",
+    "version": "2.0.112.42",
+    "date": "2026-12-01",
+    "date_ru": "01.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -41253,6 +41277,18 @@
     "date_ru": "14.08.2015",
     "source": "its.1c.ru news",
     "month": "201508",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "StateAccounting20_2_0",
+    "config_name": "Бухгалтерия государственного учреждения (2.0)",
+    "source_config_id": "StateAccounting20",
+    "version_branch": "2.0",
+    "version": "2.0.112.42",
+    "date": "2026-12-01",
+    "date_ru": "01.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -64221,6 +64257,18 @@
     "date_ru": "18.01.2021",
     "source": "its.1c.ru news",
     "month": "202101",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "LED19_1_9",
+    "config_name": "Библиотека электронных документов (1.9)",
+    "source_config_id": "LED19",
+    "version_branch": "1.9",
+    "version": "1.9.16.89",
+    "date": "2026-12-02",
+    "date_ru": "02.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -97240,6 +97288,18 @@
     "config_name": "Управление производственным предприятием (1.3)",
     "source_config_id": "Enterprise13",
     "version_branch": "1.3",
+    "version": "1.3.289.1",
+    "date": "2026-12-02",
+    "date_ru": "02.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "Enterprise13_1_3",
+    "config_name": "Управление производственным предприятием (1.3)",
+    "source_config_id": "Enterprise13",
+    "version_branch": "1.3",
     "version": "1.3.288.3",
     "date": "2026-11-20",
     "date_ru": "20.11.2026",
@@ -108141,6 +108201,18 @@
     "date_ru": "28.12.2023",
     "source": "its.1c.ru news",
     "month": "202312",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "BudgetConsolidation34_3_4",
+    "config_name": "Свод отчетов ПРОФ (3.4)",
+    "source_config_id": "BudgetConsolidation34",
+    "version_branch": "3.4",
+    "version": "3.4.74.1",
+    "date": "2026-12-02",
+    "date_ru": "02.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -123296,6 +123368,18 @@
     "config_name": "Садовод (базовая версия) (3.0)",
     "source_config_id": "AccountingGPBase",
     "version_branch": "3.0",
+    "version": "3.0.212.4",
+    "date": "2026-12-01",
+    "date_ru": "01.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "AccountingGPBase_3_0",
+    "config_name": "Садовод (базовая версия) (3.0)",
+    "source_config_id": "AccountingGPBase",
+    "version_branch": "3.0",
     "version": "3.0.211.3",
     "date": "2026-11-20",
     "date_ru": "20.11.2026",
@@ -125785,6 +125869,18 @@
     "date_ru": "06.08.2019",
     "source": "its.1c.ru news",
     "month": "201908",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "AccountingGP_3_0",
+    "config_name": "Садовод (3.0)",
+    "source_config_id": "AccountingGP",
+    "version_branch": "3.0",
+    "version": "3.0.212.4",
+    "date": "2026-12-01",
+    "date_ru": "01.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {

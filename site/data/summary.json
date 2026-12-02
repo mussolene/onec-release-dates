@@ -426,11 +426,11 @@
       "config_name": "Библиотека электронных документов (1.9)",
       "source_config_id": "LED19",
       "version_branch": "1.9",
-      "version": "1.9.17.14",
-      "date": "2026-11-27",
-      "date_ru": "27.11.2026",
+      "version": "1.9.16.89",
+      "date": "2026-12-02",
+      "date_ru": "02.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -438,19 +438,19 @@
       "config_name": "Библиотека электронных документов (1.9)",
       "source_config_id": "LED19",
       "version_branch": "1.9",
-      "version": "1.9.15.82",
-      "date": "2025-11-18",
-      "date_ru": "18.11.2025",
+      "version": "1.9.15.90",
+      "date": "2025-12-02",
+      "date_ru": "02.12.2025",
       "source": "its.1c.ru news",
-      "month": "202511",
+      "month": "202512",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-27",
+      "cutoff": "2025-12-02",
       "count": 17
     },
-    "release_count": 64,
+    "release_count": 65,
     "sources": [
       "its.1c.ru news"
     ]
@@ -882,11 +882,11 @@
       "config_name": "Садовод (3.0)",
       "source_config_id": "AccountingGP",
       "version_branch": "3.0",
-      "version": "3.0.211.3",
-      "date": "2026-11-20",
-      "date_ru": "20.11.2026",
+      "version": "3.0.212.4",
+      "date": "2026-12-01",
+      "date_ru": "01.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -894,19 +894,19 @@
       "config_name": "Садовод (3.0)",
       "source_config_id": "AccountingGP",
       "version_branch": "3.0",
-      "version": "3.0.186.2",
-      "date": "2025-11-14",
-      "date_ru": "14.11.2025",
+      "version": "3.0.187.3",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
       "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-20",
+      "cutoff": "2025-12-01",
       "count": 28
     },
-    "release_count": 208,
+    "release_count": 209,
     "sources": [
       "its.1c.ru news"
     ]
@@ -920,11 +920,11 @@
       "config_name": "Садовод (базовая версия) (3.0)",
       "source_config_id": "AccountingGPBase",
       "version_branch": "3.0",
-      "version": "3.0.211.3",
-      "date": "2026-11-20",
-      "date_ru": "20.11.2026",
+      "version": "3.0.212.4",
+      "date": "2026-12-01",
+      "date_ru": "01.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -932,19 +932,19 @@
       "config_name": "Садовод (3.0)",
       "source_config_id": "AccountingGPBase",
       "version_branch": "3.0",
-      "version": "3.0.186.2",
-      "date": "2025-11-14",
-      "date_ru": "14.11.2025",
+      "version": "3.0.187.3",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
       "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-20",
+      "cutoff": "2025-12-01",
       "count": 28
     },
-    "release_count": 208,
+    "release_count": 209,
     "sources": [
       "its.1c.ru news"
     ]
@@ -996,11 +996,11 @@
       "config_name": "Управление производственным предприятием (1.3)",
       "source_config_id": "Enterprise13",
       "version_branch": "1.3",
-      "version": "1.3.288.3",
-      "date": "2026-11-20",
-      "date_ru": "20.11.2026",
+      "version": "1.3.289.1",
+      "date": "2026-12-02",
+      "date_ru": "02.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -1008,19 +1008,19 @@
       "config_name": "Управление производственным предприятием (1.3)",
       "source_config_id": "Enterprise13",
       "version_branch": "1.3",
-      "version": "1.3.258.1",
-      "date": "2025-10-30",
-      "date_ru": "30.10.2025",
+      "version": "1.3.259.1",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-20",
+      "cutoff": "2025-12-02",
       "count": 45
     },
-    "release_count": 380,
+    "release_count": 381,
     "sources": [
       "its.1c.ru news"
     ]
@@ -1870,11 +1870,11 @@
       "config_name": "Бухгалтерия государственного учреждения (2.0)",
       "source_config_id": "StateAccounting20",
       "version_branch": "2.0",
-      "version": "2.0.111.70",
-      "date": "2026-10-30",
-      "date_ru": "30.10.2026",
+      "version": "2.0.112.42",
+      "date": "2026-12-01",
+      "date_ru": "01.12.2026",
       "source": "its.1c.ru news",
-      "month": "202610",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -1882,19 +1882,19 @@
       "config_name": "Бухгалтерия государственного учреждения (2.0)",
       "source_config_id": "StateAccounting20",
       "version_branch": "2.0",
-      "version": "2.0.106.57",
-      "date": "2025-10-30",
-      "date_ru": "30.10.2025",
+      "version": "2.0.106.69",
+      "date": "2025-11-28",
+      "date_ru": "28.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-10-30",
+      "cutoff": "2025-12-01",
       "count": 21
     },
-    "release_count": 343,
+    "release_count": 344,
     "sources": [
       "its.1c.ru news"
     ]
@@ -1946,11 +1946,11 @@
       "config_name": "Бухгалтерия государственного учреждения базовая (2.0)",
       "source_config_id": "StateAccountingBase20",
       "version_branch": "2.0",
-      "version": "2.0.111.70",
-      "date": "2026-10-30",
-      "date_ru": "30.10.2026",
+      "version": "2.0.112.42",
+      "date": "2026-12-01",
+      "date_ru": "01.12.2026",
       "source": "its.1c.ru news",
-      "month": "202610",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -1958,19 +1958,19 @@
       "config_name": "Бухгалтерия государственного учреждения (2.0)",
       "source_config_id": "StateAccountingBase20",
       "version_branch": "2.0",
-      "version": "2.0.106.57",
-      "date": "2025-10-30",
-      "date_ru": "30.10.2025",
+      "version": "2.0.106.69",
+      "date": "2025-11-28",
+      "date_ru": "28.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-10-30",
+      "cutoff": "2025-12-01",
       "count": 21
     },
-    "release_count": 228,
+    "release_count": 229,
     "sources": [
       "its.1c.ru news"
     ]
@@ -1984,11 +1984,11 @@
       "config_name": "Бухгалтерия государственного учреждения КОРП (2.0)",
       "source_config_id": "StateAccountingCorp",
       "version_branch": "2.0",
-      "version": "2.0.111.70",
-      "date": "2026-10-30",
-      "date_ru": "30.10.2026",
+      "version": "2.0.112.42",
+      "date": "2026-12-01",
+      "date_ru": "01.12.2026",
       "source": "its.1c.ru news",
-      "month": "202610",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -1996,19 +1996,19 @@
       "config_name": "Бухгалтерия государственного учреждения (2.0)",
       "source_config_id": "StateAccountingCorp",
       "version_branch": "2.0",
-      "version": "2.0.106.57",
-      "date": "2025-10-30",
-      "date_ru": "30.10.2025",
+      "version": "2.0.106.69",
+      "date": "2025-11-28",
+      "date_ru": "28.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-10-30",
+      "cutoff": "2025-12-01",
       "count": 21
     },
-    "release_count": 115,
+    "release_count": 116,
     "sources": [
       "its.1c.ru news"
     ]
@@ -4682,11 +4682,11 @@
       "config_name": "Свод отчетов ПРОФ (3.4)",
       "source_config_id": "BudgetConsolidation34",
       "version_branch": "3.4",
-      "version": "3.4.73.3",
-      "date": "2026-09-09",
-      "date_ru": "09.09.2026",
+      "version": "3.4.74.1",
+      "date": "2026-12-02",
+      "date_ru": "02.12.2026",
       "source": "its.1c.ru news",
-      "month": "202609",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -4703,10 +4703,10 @@
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-09-09",
-      "count": 7
+      "cutoff": "2025-12-02",
+      "count": 8
     },
-    "release_count": 42,
+    "release_count": 43,
     "sources": [
       "its.1c.ru news"
     ]

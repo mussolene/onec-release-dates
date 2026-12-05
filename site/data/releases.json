@@ -89212,6 +89212,18 @@
     "config_name": "ERP.Управление холдингом (3.2)",
     "source_config_id": "ERP_UH32",
     "version_branch": "3.2",
+    "version": "3.2.12.14",
+    "date": "2026-12-04",
+    "date_ru": "04.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "ERP_UH32_3_2",
+    "config_name": "ERP.Управление холдингом (3.2)",
+    "source_config_id": "ERP_UH32",
+    "version_branch": "3.2",
     "version": "3.2.12.13",
     "date": "2026-11-05",
     "date_ru": "05.11.2026",
@@ -106125,6 +106137,18 @@
     "date_ru": "15.01.2016",
     "source": "its.1c.ru news",
     "month": "201601",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "BudgetReports_1_1",
+    "config_name": "Бюджетная отчетность (1.1)",
+    "source_config_id": "BudgetReports",
+    "version_branch": "1.1",
+    "version": "1.1.73.1",
+    "date": "2026-12-04",
+    "date_ru": "04.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -132404,6 +132428,18 @@
     "config_name": "Бухгалтерия предприятия КОРП (3.0)",
     "source_config_id": "AccountingCorp30",
     "version_branch": "3.0",
+    "version": "3.0.213.17",
+    "date": "2026-12-04",
+    "date_ru": "04.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "AccountingCorp30_3_0",
+    "config_name": "Бухгалтерия предприятия КОРП (3.0)",
+    "source_config_id": "AccountingCorp30",
+    "version_branch": "3.0",
     "version": "3.0.212.9",
     "date": "2026-11-20",
     "date_ru": "20.11.2026",
@@ -138457,6 +138493,18 @@
     "date_ru": "24.01.2017",
     "source": "its.1c.ru news",
     "month": "201701",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "AccountingBase30_3_0",
+    "config_name": "Бухгалтерия предприятия базовая (3.0)",
+    "source_config_id": "AccountingBase30",
+    "version_branch": "3.0",
+    "version": "3.0.213.17",
+    "date": "2026-12-04",
+    "date_ru": "04.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -147649,6 +147697,18 @@
     "date_ru": "12.10.2015",
     "source": "its.1c.ru news",
     "month": "201510",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "Accounting30_3_0",
+    "config_name": "Бухгалтерия предприятия (3.0)",
+    "source_config_id": "Accounting30",
+    "version_branch": "3.0",
+    "version": "3.0.213.17",
+    "date": "2026-12-04",
+    "date_ru": "04.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {

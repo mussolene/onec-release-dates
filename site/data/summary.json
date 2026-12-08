@@ -3314,11 +3314,11 @@
       "config_name": "Зарплата и кадры государственного учреждения (3.1)",
       "source_config_id": "StateHRM30",
       "version_branch": "3.1",
-      "version": "3.1.39.87",
-      "date": "2026-11-12",
-      "date_ru": "12.11.2026",
+      "version": "3.1.38.169",
+      "date": "2026-12-07",
+      "date_ru": "07.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -3326,19 +3326,19 @@
       "config_name": "Зарплата и Управление Персоналом (3.1)",
       "source_config_id": "StateHRM30",
       "version_branch": "3.1",
-      "version": "3.1.35.73",
-      "date": "2025-10-28",
-      "date_ru": "28.10.2025",
+      "version": "3.1.36.19",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-12",
-      "count": 34
+      "cutoff": "2025-12-07",
+      "count": 33
     },
-    "release_count": 398,
+    "release_count": 399,
     "sources": [
       "its.1c.ru news"
     ]
@@ -3352,11 +3352,11 @@
       "config_name": "Зарплата и кадры государственного учреждения базовая (3.1)",
       "source_config_id": "StateHRMBase",
       "version_branch": "3.1",
-      "version": "3.1.39.87",
-      "date": "2026-11-12",
-      "date_ru": "12.11.2026",
+      "version": "3.1.38.169",
+      "date": "2026-12-07",
+      "date_ru": "07.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -3364,19 +3364,19 @@
       "config_name": "Зарплата и Управление Персоналом (3.1)",
       "source_config_id": "StateHRMBase",
       "version_branch": "3.1",
-      "version": "3.1.35.73",
-      "date": "2025-10-28",
-      "date_ru": "28.10.2025",
+      "version": "3.1.36.19",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-12",
-      "count": 34
+      "cutoff": "2025-12-07",
+      "count": 33
     },
-    "release_count": 395,
+    "release_count": 396,
     "sources": [
       "its.1c.ru news"
     ]
@@ -3390,11 +3390,11 @@
       "config_name": "Зарплата и кадры государственного учреждения КОРП (3.1)",
       "source_config_id": "StateHRMCorp3",
       "version_branch": "3.1",
-      "version": "3.1.39.87",
-      "date": "2026-11-12",
-      "date_ru": "12.11.2026",
+      "version": "3.1.38.169",
+      "date": "2026-12-07",
+      "date_ru": "07.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -3402,19 +3402,19 @@
       "config_name": "Зарплата и Управление Персоналом (3.1)",
       "source_config_id": "StateHRMCorp3",
       "version_branch": "3.1",
-      "version": "3.1.35.73",
-      "date": "2025-10-28",
-      "date_ru": "28.10.2025",
+      "version": "3.1.36.19",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-12",
-      "count": 34
+      "cutoff": "2025-12-07",
+      "count": 33
     },
-    "release_count": 367,
+    "release_count": 368,
     "sources": [
       "its.1c.ru news"
     ]
@@ -3504,11 +3504,11 @@
       "config_name": "Зарплата и Управление Персоналом (3.1)",
       "source_config_id": "HRM30",
       "version_branch": "3.1",
-      "version": "3.1.39.87",
-      "date": "2026-11-12",
-      "date_ru": "12.11.2026",
+      "version": "3.1.38.169",
+      "date": "2026-12-07",
+      "date_ru": "07.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -3516,19 +3516,19 @@
       "config_name": "Зарплата и Управление Персоналом (3.1)",
       "source_config_id": "HRM30",
       "version_branch": "3.1",
-      "version": "3.1.35.73",
-      "date": "2025-10-28",
-      "date_ru": "28.10.2025",
+      "version": "3.1.36.19",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-12",
-      "count": 34
+      "cutoff": "2025-12-07",
+      "count": 33
     },
-    "release_count": 397,
+    "release_count": 398,
     "sources": [
       "its.1c.ru news"
     ]
@@ -3618,11 +3618,11 @@
       "config_name": "Зарплата и Управление Персоналом базовая (3.1)",
       "source_config_id": "HRMBase30",
       "version_branch": "3.1",
-      "version": "3.1.39.87",
-      "date": "2026-11-12",
-      "date_ru": "12.11.2026",
+      "version": "3.1.38.169",
+      "date": "2026-12-07",
+      "date_ru": "07.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -3630,19 +3630,19 @@
       "config_name": "Зарплата и Управление Персоналом (3.1)",
       "source_config_id": "HRMBase30",
       "version_branch": "3.1",
-      "version": "3.1.35.73",
-      "date": "2025-10-28",
-      "date_ru": "28.10.2025",
+      "version": "3.1.36.19",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-12",
-      "count": 34
+      "cutoff": "2025-12-07",
+      "count": 33
     },
-    "release_count": 395,
+    "release_count": 396,
     "sources": [
       "its.1c.ru news"
     ]
@@ -3732,11 +3732,11 @@
       "config_name": "Зарплата и управление персоналом КОРП (3.1)",
       "source_config_id": "HRMCorp30",
       "version_branch": "3.1",
-      "version": "3.1.39.87",
-      "date": "2026-11-12",
-      "date_ru": "12.11.2026",
+      "version": "3.1.38.169",
+      "date": "2026-12-07",
+      "date_ru": "07.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -3744,19 +3744,19 @@
       "config_name": "Зарплата и Управление Персоналом (3.1)",
       "source_config_id": "HRMCorp30",
       "version_branch": "3.1",
-      "version": "3.1.35.73",
-      "date": "2025-10-28",
-      "date_ru": "28.10.2025",
+      "version": "3.1.36.19",
+      "date": "2025-11-27",
+      "date_ru": "27.11.2025",
       "source": "its.1c.ru news",
-      "month": "202510",
+      "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-12",
-      "count": 34
+      "cutoff": "2025-12-07",
+      "count": 33
     },
-    "release_count": 391,
+    "release_count": 392,
     "sources": [
       "its.1c.ru news"
     ]

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-09T12:08:13",
+  "generated_at": "2026-12-10T14:55:13",
   "period": {
     "mode": "incremental_current_months",
     "days": 365
@@ -1432,11 +1432,11 @@
         "config_name": "ERP Управление предприятием (2.5)",
         "source_config_id": "EnterpriseERP20",
         "version_branch": "2.5",
-        "version": "2.5.27.117",
-        "date": "2026-11-27",
-        "date_ru": "27.11.2026",
+        "version": "2.5.27.122",
+        "date": "2026-12-09",
+        "date_ru": "09.12.2026",
         "source": "its.1c.ru news",
-        "month": "202611",
+        "month": "202612",
         "source_kind": "its"
       },
       "year_ago_release": {
@@ -1444,19 +1444,19 @@
         "config_name": "ERP Управление предприятием (2.5)",
         "source_config_id": "EnterpriseERP20",
         "version_branch": "2.5",
-        "version": "2.5.25.68",
-        "date": "2025-11-27",
-        "date_ru": "27.11.2025",
+        "version": "2.5.22.131",
+        "date": "2025-12-09",
+        "date_ru": "09.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-11-27",
-        "count": 66
+        "cutoff": "2025-12-09",
+        "count": 64
       },
-      "release_count": 368,
+      "release_count": 369,
       "sources": [
         "its.1c.ru news"
       ]
@@ -3940,11 +3940,11 @@
         "config_name": "Комплексная автоматизация (2.5)",
         "source_config_id": "ARAutomation20",
         "version_branch": "2.5",
-        "version": "2.5.27.117",
-        "date": "2026-11-27",
-        "date_ru": "27.11.2026",
+        "version": "2.5.27.122",
+        "date": "2026-12-09",
+        "date_ru": "09.12.2026",
         "source": "its.1c.ru news",
-        "month": "202611",
+        "month": "202612",
         "source_kind": "its"
       },
       "year_ago_release": {
@@ -3952,19 +3952,19 @@
         "config_name": "ERP Управление предприятием (2.5)",
         "source_config_id": "ARAutomation20",
         "version_branch": "2.5",
-        "version": "2.5.25.68",
-        "date": "2025-11-27",
-        "date_ru": "27.11.2025",
+        "version": "2.5.22.131",
+        "date": "2025-12-09",
+        "date_ru": "09.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-11-27",
-        "count": 66
+        "cutoff": "2025-12-09",
+        "count": 64
       },
-      "release_count": 338,
+      "release_count": 339,
       "sources": [
         "its.1c.ru news"
       ]
@@ -5308,11 +5308,11 @@
         "config_name": "Управление торговлей (11.5)",
         "source_config_id": "Trade110",
         "version_branch": "11.5",
-        "version": "11.5.27.117",
-        "date": "2026-11-27",
-        "date_ru": "27.11.2026",
+        "version": "11.5.27.122",
+        "date": "2026-12-09",
+        "date_ru": "09.12.2026",
         "source": "its.1c.ru news",
-        "month": "202611",
+        "month": "202612",
         "source_kind": "its"
       },
       "year_ago_release": {
@@ -5320,19 +5320,19 @@
         "config_name": "Управление торговлей (11.5)",
         "source_config_id": "Trade110",
         "version_branch": "11.5",
-        "version": "11.5.25.68",
-        "date": "2025-11-27",
-        "date_ru": "27.11.2025",
+        "version": "11.5.22.131",
+        "date": "2025-12-09",
+        "date_ru": "09.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-11-27",
-        "count": 66
+        "cutoff": "2025-12-09",
+        "count": 64
       },
-      "release_count": 327,
+      "release_count": 328,
       "sources": [
         "its.1c.ru news"
       ]
@@ -5574,11 +5574,11 @@
         "config_name": "Управление торговлей базовая (11.5)",
         "source_config_id": "TradeBase110",
         "version_branch": "11.5",
-        "version": "11.5.27.117",
-        "date": "2026-11-27",
-        "date_ru": "27.11.2026",
+        "version": "11.5.27.122",
+        "date": "2026-12-09",
+        "date_ru": "09.12.2026",
         "source": "its.1c.ru news",
-        "month": "202611",
+        "month": "202612",
         "source_kind": "its"
       },
       "year_ago_release": {
@@ -5586,19 +5586,19 @@
         "config_name": "Управление торговлей (11.5)",
         "source_config_id": "TradeBase110",
         "version_branch": "11.5",
-        "version": "11.5.25.68",
-        "date": "2025-11-27",
-        "date_ru": "27.11.2025",
+        "version": "11.5.22.131",
+        "date": "2025-12-09",
+        "date_ru": "09.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-11-27",
-        "count": 65
+        "cutoff": "2025-12-09",
+        "count": 63
       },
-      "release_count": 310,
+      "release_count": 311,
       "sources": [
         "its.1c.ru news"
       ]
@@ -8461,6 +8461,18 @@
       "date_ru": "14.08.2026",
       "source": "its.1c.ru news",
       "month": "202608",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "TradeBase110_11_5",
+      "config_name": "Управление торговлей базовая (11.5)",
+      "source_config_id": "TradeBase110",
+      "version_branch": "11.5",
+      "version": "11.5.27.122",
+      "date": "2026-12-09",
+      "date_ru": "09.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {
@@ -13945,6 +13957,18 @@
       "date_ru": "14.08.2026",
       "source": "its.1c.ru news",
       "month": "202608",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "Trade110_11_5",
+      "config_name": "Управление торговлей (11.5)",
+      "source_config_id": "Trade110",
+      "version_branch": "11.5",
+      "version": "11.5.27.122",
+      "date": "2026-12-09",
+      "date_ru": "09.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {
@@ -96428,6 +96452,18 @@
       "config_name": "ERP Управление предприятием (2.5)",
       "source_config_id": "EnterpriseERP20",
       "version_branch": "2.5",
+      "version": "2.5.27.122",
+      "date": "2026-12-09",
+      "date_ru": "09.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "EnterpriseERP20_2_5",
+      "config_name": "ERP Управление предприятием (2.5)",
+      "source_config_id": "EnterpriseERP20",
+      "version_branch": "2.5",
       "version": "2.5.27.117",
       "date": "2026-11-27",
       "date_ru": "27.11.2026",
@@ -115291,6 +115327,18 @@
       "date_ru": "14.08.2026",
       "source": "its.1c.ru news",
       "month": "202608",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "ARAutomation20_2_5",
+      "config_name": "Комплексная автоматизация (2.5)",
+      "source_config_id": "ARAutomation20",
+      "version_branch": "2.5",
+      "version": "2.5.27.122",
+      "date": "2026-12-09",
+      "date_ru": "09.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {

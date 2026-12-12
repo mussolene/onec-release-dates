@@ -350,11 +350,11 @@
       "config_name": "Библиотека электронных документов (1.1)",
       "source_config_id": "LED",
       "version_branch": "1.1",
-      "version": "1.1.31.14",
-      "date": "2026-09-05",
-      "date_ru": "05.09.2026",
+      "version": "1.1.31.16",
+      "date": "2026-12-11",
+      "date_ru": "11.12.2026",
       "source": "its.1c.ru news",
-      "month": "202609",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -371,10 +371,10 @@
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-09-05",
-      "count": 4
+      "cutoff": "2025-12-11",
+      "count": 5
     },
-    "release_count": 31,
+    "release_count": 32,
     "sources": [
       "its.1c.ru news"
     ]
@@ -4530,11 +4530,11 @@
       "config_name": "Розница (3.0)",
       "source_config_id": "Retail30",
       "version_branch": "3.0",
-      "version": "3.0.14.215",
-      "date": "2026-11-26",
-      "date_ru": "26.11.2026",
+      "version": "3.0.15.103",
+      "date": "2026-12-11",
+      "date_ru": "11.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -4542,19 +4542,19 @@
       "config_name": "Розница (3.0)",
       "source_config_id": "Retail30",
       "version_branch": "3.0",
-      "version": "3.0.12.211",
-      "date": "2025-11-24",
-      "date_ru": "24.11.2025",
+      "version": "3.0.12.214",
+      "date": "2025-11-28",
+      "date_ru": "28.11.2025",
       "source": "its.1c.ru news",
       "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-26",
+      "cutoff": "2025-12-11",
       "count": 30
     },
-    "release_count": 99,
+    "release_count": 100,
     "sources": [
       "its.1c.ru news"
     ]
@@ -4644,11 +4644,11 @@
       "config_name": "Розница базовая (3.0)",
       "source_config_id": "RetailBase30",
       "version_branch": "3.0",
-      "version": "3.0.14.215",
-      "date": "2026-11-26",
-      "date_ru": "26.11.2026",
+      "version": "3.0.15.103",
+      "date": "2026-12-11",
+      "date_ru": "11.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -4656,19 +4656,19 @@
       "config_name": "Розница (3.0)",
       "source_config_id": "RetailBase30",
       "version_branch": "3.0",
-      "version": "3.0.12.211",
-      "date": "2025-11-24",
-      "date_ru": "24.11.2025",
+      "version": "3.0.12.214",
+      "date": "2025-11-28",
+      "date_ru": "28.11.2025",
       "source": "its.1c.ru news",
       "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-26",
+      "cutoff": "2025-12-11",
       "count": 32
     },
-    "release_count": 101,
+    "release_count": 102,
     "sources": [
       "its.1c.ru news"
     ]
@@ -4872,11 +4872,11 @@
       "config_name": "Управление нашей фирмой (3.0)",
       "source_config_id": "SmallBusiness30",
       "version_branch": "3.0",
-      "version": "3.0.14.215",
-      "date": "2026-11-26",
-      "date_ru": "26.11.2026",
+      "version": "3.0.15.103",
+      "date": "2026-12-11",
+      "date_ru": "11.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -4884,19 +4884,19 @@
       "config_name": "Розница (3.0)",
       "source_config_id": "SmallBusiness30",
       "version_branch": "3.0",
-      "version": "3.0.12.211",
-      "date": "2025-11-24",
-      "date_ru": "24.11.2025",
+      "version": "3.0.12.214",
+      "date": "2025-11-28",
+      "date_ru": "28.11.2025",
       "source": "its.1c.ru news",
       "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-26",
+      "cutoff": "2025-12-11",
       "count": 30
     },
-    "release_count": 99,
+    "release_count": 100,
     "sources": [
       "its.1c.ru news"
     ]
@@ -4948,11 +4948,11 @@
       "config_name": "Управление нашей фирмой Базовая (3.0)",
       "source_config_id": "SmallBusinessBase30",
       "version_branch": "3.0",
-      "version": "3.0.14.215",
-      "date": "2026-11-26",
-      "date_ru": "26.11.2026",
+      "version": "3.0.15.103",
+      "date": "2026-12-11",
+      "date_ru": "11.12.2026",
       "source": "its.1c.ru news",
-      "month": "202611",
+      "month": "202612",
       "source_kind": "its"
     },
     "year_ago_release": {
@@ -4960,19 +4960,19 @@
       "config_name": "Розница (3.0)",
       "source_config_id": "SmallBusinessBase30",
       "version_branch": "3.0",
-      "version": "3.0.12.211",
-      "date": "2025-11-24",
-      "date_ru": "24.11.2025",
+      "version": "3.0.12.214",
+      "date": "2025-11-28",
+      "date_ru": "28.11.2025",
       "source": "its.1c.ru news",
       "month": "202511",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2025-11-26",
+      "cutoff": "2025-12-11",
       "count": 32
     },
-    "release_count": 101,
+    "release_count": 102,
     "sources": [
       "its.1c.ru news"
     ]

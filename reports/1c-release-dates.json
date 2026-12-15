@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-14T15:00:19",
+  "generated_at": "2026-12-15T19:54:18",
   "period": {
     "mode": "incremental_current_months",
     "days": 365
@@ -976,11 +976,11 @@
         "config_name": "Сценарное тестирование 8 (3.0)",
         "source_config_id": "STest",
         "version_branch": "3.0",
-        "version": "3.0.40.7",
-        "date": "2026-07-29",
-        "date_ru": "29.07.2026",
+        "version": "3.0.41.53",
+        "date": "2026-12-14",
+        "date_ru": "14.12.2026",
         "source": "its.1c.ru news",
-        "month": "202607",
+        "month": "202612",
         "source_kind": "its"
       },
       "year_ago_release": {
@@ -997,10 +997,10 @@
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-07-29",
-        "count": 3
+        "cutoff": "2025-12-14",
+        "count": 4
       },
-      "release_count": 21,
+      "release_count": 22,
       "sources": [
         "its.1c.ru news"
       ]
@@ -24109,6 +24109,18 @@
       "date_ru": "20.08.2015",
       "source": "its.1c.ru news",
       "month": "201508",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "STest_3_0",
+      "config_name": "Сценарное тестирование 8 (3.0)",
+      "source_config_id": "STest",
+      "version_branch": "3.0",
+      "version": "3.0.41.53",
+      "date": "2026-12-14",
+      "date_ru": "14.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {

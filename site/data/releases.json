@@ -18472,6 +18472,18 @@
     "config_name": "Сценарное тестирование 8 (3.0)",
     "source_config_id": "STest",
     "version_branch": "3.0",
+    "version": "3.0.41.53",
+    "date": "2026-12-14",
+    "date_ru": "14.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "STest_3_0",
+    "config_name": "Сценарное тестирование 8 (3.0)",
+    "source_config_id": "STest",
+    "version_branch": "3.0",
     "version": "3.0.40.7",
     "date": "2026-07-29",
     "date_ru": "29.07.2026",

@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T06:00:12",
+  "generated_at": "2026-12-19T05:48:56",
   "period": {
     "mode": "incremental_current_months",
     "days": 365
@@ -2230,9 +2230,9 @@
         "config_name": "Бухгалтерия предприятия (3.0)",
         "source_config_id": "Accounting30",
         "version_branch": "3.0",
-        "version": "3.0.213.17",
-        "date": "2026-12-04",
-        "date_ru": "04.12.2026",
+        "version": "3.0.214.23",
+        "date": "2026-12-18",
+        "date_ru": "18.12.2026",
         "source": "its.1c.ru news",
         "month": "202612",
         "source_kind": "its"
@@ -2242,19 +2242,19 @@
         "config_name": "Бухгалтерия предприятия (3.0)",
         "source_config_id": "Accounting30",
         "version_branch": "3.0",
-        "version": "3.0.187.20",
-        "date": "2025-11-25",
-        "date_ru": "25.11.2025",
+        "version": "3.0.189.29",
+        "date": "2025-12-18",
+        "date_ru": "18.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-12-04",
-        "count": 41
+        "cutoff": "2025-12-18",
+        "count": 39
       },
-      "release_count": 504,
+      "release_count": 505,
       "sources": [
         "its.1c.ru news"
       ]
@@ -2344,9 +2344,9 @@
         "config_name": "Бухгалтерия предприятия базовая (3.0)",
         "source_config_id": "AccountingBase30",
         "version_branch": "3.0",
-        "version": "3.0.213.17",
-        "date": "2026-12-04",
-        "date_ru": "04.12.2026",
+        "version": "3.0.214.23",
+        "date": "2026-12-18",
+        "date_ru": "18.12.2026",
         "source": "its.1c.ru news",
         "month": "202612",
         "source_kind": "its"
@@ -2356,19 +2356,19 @@
         "config_name": "Бухгалтерия предприятия (3.0)",
         "source_config_id": "AccountingBase30",
         "version_branch": "3.0",
-        "version": "3.0.187.20",
-        "date": "2025-11-25",
-        "date_ru": "25.11.2025",
+        "version": "3.0.189.29",
+        "date": "2025-12-18",
+        "date_ru": "18.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-12-04",
-        "count": 41
+        "cutoff": "2025-12-18",
+        "count": 39
       },
-      "release_count": 504,
+      "release_count": 505,
       "sources": [
         "its.1c.ru news"
       ]
@@ -2458,9 +2458,9 @@
         "config_name": "Бухгалтерия предприятия КОРП (3.0)",
         "source_config_id": "AccountingCorp30",
         "version_branch": "3.0",
-        "version": "3.0.213.17",
-        "date": "2026-12-04",
-        "date_ru": "04.12.2026",
+        "version": "3.0.214.23",
+        "date": "2026-12-18",
+        "date_ru": "18.12.2026",
         "source": "its.1c.ru news",
         "month": "202612",
         "source_kind": "its"
@@ -2470,19 +2470,19 @@
         "config_name": "Бухгалтерия предприятия (3.0)",
         "source_config_id": "AccountingCorp30",
         "version_branch": "3.0",
-        "version": "3.0.187.20",
-        "date": "2025-11-25",
-        "date_ru": "25.11.2025",
+        "version": "3.0.189.29",
+        "date": "2025-12-18",
+        "date_ru": "18.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-12-04",
-        "count": 41
+        "cutoff": "2025-12-18",
+        "count": 39
       },
-      "release_count": 504,
+      "release_count": 505,
       "sources": [
         "its.1c.ru news"
       ]
@@ -4244,11 +4244,11 @@
         "config_name": "Корпоративный инструментальный пакет 8 (2.2)",
         "source_config_id": "ETP",
         "version_branch": "2.2",
-        "version": "2.2.3.3",
-        "date": "2026-10-22",
-        "date_ru": "22.10.2026",
+        "version": "2.2.4.2",
+        "date": "2026-12-18",
+        "date_ru": "18.12.2026",
         "source": "its.1c.ru news",
-        "month": "202610",
+        "month": "202612",
         "source_kind": "its"
       },
       "year_ago_release": {
@@ -4256,19 +4256,19 @@
         "config_name": "Корпоративный инструментальный пакет 8 (2.2)",
         "source_config_id": "ETP",
         "version_branch": "2.2",
-        "version": "2.2.3.3",
-        "date": "2026-10-22",
-        "date_ru": "22.10.2026",
+        "version": "2.2.4.2",
+        "date": "2026-12-18",
+        "date_ru": "18.12.2026",
         "source": "its.1c.ru news",
-        "month": "202610",
+        "month": "202612",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-10-22",
-        "count": 5
+        "cutoff": "2025-12-18",
+        "count": 6
       },
-      "release_count": 5,
+      "release_count": 6,
       "sources": [
         "its.1c.ru news"
       ]
@@ -90236,6 +90236,18 @@
       "config_name": "Корпоративный инструментальный пакет 8 (2.2)",
       "source_config_id": "ETP",
       "version_branch": "2.2",
+      "version": "2.2.4.2",
+      "date": "2026-12-18",
+      "date_ru": "18.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "ETP_2_2",
+      "config_name": "Корпоративный инструментальный пакет 8 (2.2)",
+      "source_config_id": "ETP",
+      "version_branch": "2.2",
       "version": "2.2.3.3",
       "date": "2026-10-22",
       "date_ru": "22.10.2026",
@@ -138648,6 +138660,18 @@
       "config_name": "Бухгалтерия предприятия КОРП (3.0)",
       "source_config_id": "AccountingCorp30",
       "version_branch": "3.0",
+      "version": "3.0.214.23",
+      "date": "2026-12-18",
+      "date_ru": "18.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "AccountingCorp30_3_0",
+      "config_name": "Бухгалтерия предприятия КОРП (3.0)",
+      "source_config_id": "AccountingCorp30",
+      "version_branch": "3.0",
       "version": "3.0.213.17",
       "date": "2026-12-04",
       "date_ru": "04.12.2026",
@@ -144713,6 +144737,18 @@
       "date_ru": "24.01.2017",
       "source": "its.1c.ru news",
       "month": "201701",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "AccountingBase30_3_0",
+      "config_name": "Бухгалтерия предприятия базовая (3.0)",
+      "source_config_id": "AccountingBase30",
+      "version_branch": "3.0",
+      "version": "3.0.214.23",
+      "date": "2026-12-18",
+      "date_ru": "18.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {
@@ -153917,6 +153953,18 @@
       "date_ru": "12.10.2015",
       "source": "its.1c.ru news",
       "month": "201510",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "Accounting30_3_0",
+      "config_name": "Бухгалтерия предприятия (3.0)",
+      "source_config_id": "Accounting30",
+      "version_branch": "3.0",
+      "version": "3.0.214.23",
+      "date": "2026-12-18",
+      "date_ru": "18.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {

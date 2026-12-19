@@ -84592,6 +84592,18 @@
     "config_name": "Корпоративный инструментальный пакет 8 (2.2)",
     "source_config_id": "ETP",
     "version_branch": "2.2",
+    "version": "2.2.4.2",
+    "date": "2026-12-18",
+    "date_ru": "18.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "ETP_2_2",
+    "config_name": "Корпоративный инструментальный пакет 8 (2.2)",
+    "source_config_id": "ETP",
+    "version_branch": "2.2",
     "version": "2.2.3.3",
     "date": "2026-10-22",
     "date_ru": "22.10.2026",
@@ -133004,6 +133016,18 @@
     "config_name": "Бухгалтерия предприятия КОРП (3.0)",
     "source_config_id": "AccountingCorp30",
     "version_branch": "3.0",
+    "version": "3.0.214.23",
+    "date": "2026-12-18",
+    "date_ru": "18.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "AccountingCorp30_3_0",
+    "config_name": "Бухгалтерия предприятия КОРП (3.0)",
+    "source_config_id": "AccountingCorp30",
+    "version_branch": "3.0",
     "version": "3.0.213.17",
     "date": "2026-12-04",
     "date_ru": "04.12.2026",
@@ -139069,6 +139093,18 @@
     "date_ru": "24.01.2017",
     "source": "its.1c.ru news",
     "month": "201701",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "AccountingBase30_3_0",
+    "config_name": "Бухгалтерия предприятия базовая (3.0)",
+    "source_config_id": "AccountingBase30",
+    "version_branch": "3.0",
+    "version": "3.0.214.23",
+    "date": "2026-12-18",
+    "date_ru": "18.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -148273,6 +148309,18 @@
     "date_ru": "12.10.2015",
     "source": "its.1c.ru news",
     "month": "201510",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "Accounting30_3_0",
+    "config_name": "Бухгалтерия предприятия (3.0)",
+    "source_config_id": "Accounting30",
+    "version_branch": "3.0",
+    "version": "3.0.214.23",
+    "date": "2026-12-18",
+    "date_ru": "18.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {

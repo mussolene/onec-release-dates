@@ -2677,20 +2677,20 @@
     },
     "year_ago_release": {
       "config_id": "ContractsBase_1_0",
-      "config_name": "Договорчики базовая (1.0)",
+      "config_name": "Договоры ПРОФ (1.0)",
       "source_config_id": "ContractsBase",
       "version_branch": "1.0",
-      "version": "1.0.3.1",
-      "date": "2016-05-16",
-      "date_ru": "16.05.2016",
+      "version": "1.0.7.2",
+      "date": "2025-12-23",
+      "date_ru": "23.12.2025",
       "source": "its.1c.ru news",
-      "month": "201605",
+      "month": "202512",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2024-12-23",
-      "count": 3
+      "cutoff": "2025-12-23",
+      "count": 1
     },
     "release_count": 4,
     "sources": [
@@ -2715,20 +2715,20 @@
     },
     "year_ago_release": {
       "config_id": "Contracts_1_0",
-      "config_name": "Договорчики ПРОФ (1.0)",
+      "config_name": "Договоры ПРОФ (1.0)",
       "source_config_id": "Contracts",
       "version_branch": "1.0",
-      "version": "1.0.3.1",
-      "date": "2016-05-16",
-      "date_ru": "16.05.2016",
+      "version": "1.0.7.2",
+      "date": "2025-12-23",
+      "date_ru": "23.12.2025",
       "source": "its.1c.ru news",
-      "month": "201605",
+      "month": "202512",
       "source_kind": "its"
     },
     "period": {
       "days": 365,
-      "cutoff": "2024-12-23",
-      "count": 3
+      "cutoff": "2025-12-23",
+      "count": 1
     },
     "release_count": 4,
     "sources": [

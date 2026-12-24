@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-23T06:43:29",
+  "generated_at": "2026-12-24T06:53:30",
   "period": {
     "mode": "incremental_current_months",
     "days": 365
@@ -1888,9 +1888,9 @@
         "config_name": "Бухгалтерия государственного учреждения (2.0)",
         "source_config_id": "StateAccounting20",
         "version_branch": "2.0",
-        "version": "2.0.112.42",
-        "date": "2026-12-01",
-        "date_ru": "01.12.2026",
+        "version": "2.0.113.16",
+        "date": "2026-12-23",
+        "date_ru": "23.12.2026",
         "source": "its.1c.ru news",
         "month": "202612",
         "source_kind": "its"
@@ -1900,19 +1900,19 @@
         "config_name": "Бухгалтерия государственного учреждения (2.0)",
         "source_config_id": "StateAccounting20",
         "version_branch": "2.0",
-        "version": "2.0.106.69",
-        "date": "2025-11-28",
-        "date_ru": "28.11.2025",
+        "version": "2.0.107.44",
+        "date": "2025-12-18",
+        "date_ru": "18.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-12-01",
+        "cutoff": "2025-12-23",
         "count": 21
       },
-      "release_count": 344,
+      "release_count": 345,
       "sources": [
         "its.1c.ru news"
       ]
@@ -1964,9 +1964,9 @@
         "config_name": "Бухгалтерия государственного учреждения базовая (2.0)",
         "source_config_id": "StateAccountingBase20",
         "version_branch": "2.0",
-        "version": "2.0.112.42",
-        "date": "2026-12-01",
-        "date_ru": "01.12.2026",
+        "version": "2.0.113.16",
+        "date": "2026-12-23",
+        "date_ru": "23.12.2026",
         "source": "its.1c.ru news",
         "month": "202612",
         "source_kind": "its"
@@ -1976,19 +1976,19 @@
         "config_name": "Бухгалтерия государственного учреждения (2.0)",
         "source_config_id": "StateAccountingBase20",
         "version_branch": "2.0",
-        "version": "2.0.106.69",
-        "date": "2025-11-28",
-        "date_ru": "28.11.2025",
+        "version": "2.0.107.44",
+        "date": "2025-12-18",
+        "date_ru": "18.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-12-01",
+        "cutoff": "2025-12-23",
         "count": 21
       },
-      "release_count": 229,
+      "release_count": 230,
       "sources": [
         "its.1c.ru news"
       ]
@@ -2002,9 +2002,9 @@
         "config_name": "Бухгалтерия государственного учреждения КОРП (2.0)",
         "source_config_id": "StateAccountingCorp",
         "version_branch": "2.0",
-        "version": "2.0.112.42",
-        "date": "2026-12-01",
-        "date_ru": "01.12.2026",
+        "version": "2.0.113.16",
+        "date": "2026-12-23",
+        "date_ru": "23.12.2026",
         "source": "its.1c.ru news",
         "month": "202612",
         "source_kind": "its"
@@ -2014,19 +2014,19 @@
         "config_name": "Бухгалтерия государственного учреждения (2.0)",
         "source_config_id": "StateAccountingCorp",
         "version_branch": "2.0",
-        "version": "2.0.106.69",
-        "date": "2025-11-28",
-        "date_ru": "28.11.2025",
+        "version": "2.0.107.44",
+        "date": "2025-12-18",
+        "date_ru": "18.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-12-01",
+        "cutoff": "2025-12-23",
         "count": 21
       },
-      "release_count": 116,
+      "release_count": 117,
       "sources": [
         "its.1c.ru news"
       ]
@@ -2078,9 +2078,9 @@
         "config_name": "Бухгалтерия некоммерческой организации (3.0)",
         "source_config_id": "AccountingNPO",
         "version_branch": "3.0",
-        "version": "3.0.213.5",
-        "date": "2026-12-08",
-        "date_ru": "08.12.2026",
+        "version": "3.0.214.6",
+        "date": "2026-12-23",
+        "date_ru": "23.12.2026",
         "source": "its.1c.ru news",
         "month": "202612",
         "source_kind": "its"
@@ -2090,19 +2090,19 @@
         "config_name": "Бухгалтерия некоммерческой организации (3.0)",
         "source_config_id": "AccountingNPO",
         "version_branch": "3.0",
-        "version": "3.0.187.22",
-        "date": "2025-11-26",
-        "date_ru": "26.11.2025",
+        "version": "3.0.189.10",
+        "date": "2025-12-19",
+        "date_ru": "19.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-12-08",
-        "count": 41
+        "cutoff": "2025-12-23",
+        "count": 39
       },
-      "release_count": 235,
+      "release_count": 236,
       "sources": [
         "its.1c.ru news"
       ]
@@ -2116,9 +2116,9 @@
         "config_name": "Бухгалтерия некоммерческой организации КОРП (3.0)",
         "source_config_id": "AccountingNPOCorp",
         "version_branch": "3.0",
-        "version": "3.0.213.5",
-        "date": "2026-12-08",
-        "date_ru": "08.12.2026",
+        "version": "3.0.214.6",
+        "date": "2026-12-23",
+        "date_ru": "23.12.2026",
         "source": "its.1c.ru news",
         "month": "202612",
         "source_kind": "its"
@@ -2128,19 +2128,19 @@
         "config_name": "Бухгалтерия некоммерческой организации (3.0)",
         "source_config_id": "AccountingNPOCorp",
         "version_branch": "3.0",
-        "version": "3.0.187.22",
-        "date": "2025-11-26",
-        "date_ru": "26.11.2025",
+        "version": "3.0.189.10",
+        "date": "2025-12-19",
+        "date_ru": "19.12.2025",
         "source": "its.1c.ru news",
-        "month": "202511",
+        "month": "202512",
         "source_kind": "its"
       },
       "period": {
         "days": 365,
-        "cutoff": "2025-12-08",
-        "count": 41
+        "cutoff": "2025-12-23",
+        "count": 39
       },
-      "release_count": 222,
+      "release_count": 223,
       "sources": [
         "its.1c.ru news"
       ]
@@ -38936,6 +38936,18 @@
       "config_name": "Бухгалтерия государственного учреждения КОРП (2.0)",
       "source_config_id": "StateAccountingCorp",
       "version_branch": "2.0",
+      "version": "2.0.113.16",
+      "date": "2026-12-23",
+      "date_ru": "23.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "StateAccountingCorp_2_0",
+      "config_name": "Бухгалтерия государственного учреждения КОРП (2.0)",
+      "source_config_id": "StateAccountingCorp",
+      "version_branch": "2.0",
       "version": "2.0.112.42",
       "date": "2026-12-01",
       "date_ru": "01.12.2026",
@@ -42337,6 +42349,18 @@
       "date_ru": "14.08.2015",
       "source": "its.1c.ru news",
       "month": "201508",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "StateAccountingBase20_2_0",
+      "config_name": "Бухгалтерия государственного учреждения базовая (2.0)",
+      "source_config_id": "StateAccountingBase20",
+      "version_branch": "2.0",
+      "version": "2.0.113.16",
+      "date": "2026-12-23",
+      "date_ru": "23.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {
@@ -47101,6 +47125,18 @@
       "date_ru": "14.08.2015",
       "source": "its.1c.ru news",
       "month": "201508",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "StateAccounting20_2_0",
+      "config_name": "Бухгалтерия государственного учреждения (2.0)",
+      "source_config_id": "StateAccounting20",
+      "version_branch": "2.0",
+      "version": "2.0.113.16",
+      "date": "2026-12-23",
+      "date_ru": "23.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {
@@ -124128,6 +124164,18 @@
       "config_name": "Бухгалтерия некоммерческой организации КОРП (3.0)",
       "source_config_id": "AccountingNPOCorp",
       "version_branch": "3.0",
+      "version": "3.0.214.6",
+      "date": "2026-12-23",
+      "date_ru": "23.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "AccountingNPOCorp_3_0",
+      "config_name": "Бухгалтерия некоммерческой организации КОРП (3.0)",
+      "source_config_id": "AccountingNPOCorp",
+      "version_branch": "3.0",
       "version": "3.0.213.5",
       "date": "2026-12-08",
       "date_ru": "08.12.2026",
@@ -126785,6 +126833,18 @@
       "date_ru": "27.09.2019",
       "source": "its.1c.ru news",
       "month": "201909",
+      "source_kind": "its"
+    },
+    {
+      "config_id": "AccountingNPO_3_0",
+      "config_name": "Бухгалтерия некоммерческой организации (3.0)",
+      "source_config_id": "AccountingNPO",
+      "version_branch": "3.0",
+      "version": "3.0.214.6",
+      "date": "2026-12-23",
+      "date_ru": "23.12.2026",
+      "source": "its.1c.ru news",
+      "month": "202612",
       "source_kind": "its"
     },
     {

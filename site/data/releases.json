@@ -33292,6 +33292,18 @@
     "config_name": "Бухгалтерия государственного учреждения КОРП (2.0)",
     "source_config_id": "StateAccountingCorp",
     "version_branch": "2.0",
+    "version": "2.0.113.16",
+    "date": "2026-12-23",
+    "date_ru": "23.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "StateAccountingCorp_2_0",
+    "config_name": "Бухгалтерия государственного учреждения КОРП (2.0)",
+    "source_config_id": "StateAccountingCorp",
+    "version_branch": "2.0",
     "version": "2.0.112.42",
     "date": "2026-12-01",
     "date_ru": "01.12.2026",
@@ -36693,6 +36705,18 @@
     "date_ru": "14.08.2015",
     "source": "its.1c.ru news",
     "month": "201508",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "StateAccountingBase20_2_0",
+    "config_name": "Бухгалтерия государственного учреждения базовая (2.0)",
+    "source_config_id": "StateAccountingBase20",
+    "version_branch": "2.0",
+    "version": "2.0.113.16",
+    "date": "2026-12-23",
+    "date_ru": "23.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -41457,6 +41481,18 @@
     "date_ru": "14.08.2015",
     "source": "its.1c.ru news",
     "month": "201508",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "StateAccounting20_2_0",
+    "config_name": "Бухгалтерия государственного учреждения (2.0)",
+    "source_config_id": "StateAccounting20",
+    "version_branch": "2.0",
+    "version": "2.0.113.16",
+    "date": "2026-12-23",
+    "date_ru": "23.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
@@ -118484,6 +118520,18 @@
     "config_name": "Бухгалтерия некоммерческой организации КОРП (3.0)",
     "source_config_id": "AccountingNPOCorp",
     "version_branch": "3.0",
+    "version": "3.0.214.6",
+    "date": "2026-12-23",
+    "date_ru": "23.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "AccountingNPOCorp_3_0",
+    "config_name": "Бухгалтерия некоммерческой организации КОРП (3.0)",
+    "source_config_id": "AccountingNPOCorp",
+    "version_branch": "3.0",
     "version": "3.0.213.5",
     "date": "2026-12-08",
     "date_ru": "08.12.2026",
@@ -121141,6 +121189,18 @@
     "date_ru": "27.09.2019",
     "source": "its.1c.ru news",
     "month": "201909",
+    "source_kind": "its"
+  },
+  {
+    "config_id": "AccountingNPO_3_0",
+    "config_name": "Бухгалтерия некоммерческой организации (3.0)",
+    "source_config_id": "AccountingNPO",
+    "version_branch": "3.0",
+    "version": "3.0.214.6",
+    "date": "2026-12-23",
+    "date_ru": "23.12.2026",
+    "source": "its.1c.ru news",
+    "month": "202612",
     "source_kind": "its"
   },
   {
